@@ -36,5 +36,7 @@ public class Paquete {
 	public int getNivelUrgencia() {
 		return nivelUrgencia;
 	}
-
+	public String toString() {
+		return id+" "+codigo+" "+pesoKg+" "+contieneAlimentos+" "+nivelUrgencia;
+	}
 }
